@@ -1,3 +1,14 @@
+###isEmpty or isNull
+
+```java
+private boolean isEmptyOrNull(String text) {
+	if (text!= null && !TextUtils.isEmpty(text)) {
+		return true;
+	}
+	return false;
+}
+```
+
 ###Email id Validation
 
 ```java
@@ -15,6 +26,17 @@ private boolean isValidEmailID(String email) {
 private boolean isValidPassword(String password) {
 	if (password!= null && password.length() > 6) {
 		return true;
+	}
+	return false;
+}
+```
+
+###Phone Number Validation
+
+```java
+private boolean isPhoneNumber(String phone) {
+	if (phone!= null && (phone.length() > 6 || phone.length() < 13)) {
+		return PhoneNumberUtils.isGlobalPhoneNumber(phone);
 	}
 	return false;
 }
