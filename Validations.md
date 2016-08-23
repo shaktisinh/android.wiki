@@ -34,7 +34,7 @@ private boolean isValidPassword(String password) {
 ###Phone Number Validation
 
 ```java
-private boolean isPhoneNumber(String phone) {
+private boolean isValidPhoneNumber(String phone) {
 	if (phone!= null && (phone.length() > 6 || phone.length() < 13)) {
 		return PhoneNumberUtils.isGlobalPhoneNumber(phone);
 	}
