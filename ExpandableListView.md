@@ -166,3 +166,19 @@
 </LinearLayout>
 ```
 
+# Step 3: Create DataHolder Class
+Create String object place, order number to display State name and Number of Orders of State. Also create ArrayList of child recods.
+
+```java
+public class DataHolder {
+    String place;
+    String orderNumbers;
+    ArrayList<ChildDataHolder> childDataHolder;
+
+    DataHolder(String place,String orderNumbers)
+    {
+        this.place = place;
+        this.orderNumbers = orderNumbers;
+    }
+}
+```
